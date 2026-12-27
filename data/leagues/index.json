@@ -1,0 +1,23 @@
+{
+  "updatedAt": "2026-12-27T06:46:26.855Z",
+  "leagues": [
+    {
+      "leagueId": "kbo-2026-main",
+      "name": "KBO 2026 공식 리그",
+      "season": 2026,
+      "mode": "replay",
+      "scoringType": "H2H_CATEGORIES",
+      "commissionerGithub": "flowersleep",
+      "commissionerTeamId": "team-1",
+      "commissionerTheme": "LG",
+      "draftStatus": "PRE_DRAFT",
+      "currentDate": "2026-03-28",
+      "currentWeek": 1,
+      "filledTeams": 1,
+      "maxTeams": 10,
+      "isPublicSpectator": true,
+      "createdAt": "2026-12-27T06:46:26.855Z",
+      "updatedAt": "2026-12-27T06:46:26.855Z"
+    }
+  ]
+}
