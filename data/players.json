@@ -70,8 +70,7 @@
    "kboTeam": "LG",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 1,
@@ -92,7 +91,8 @@
     "so": 95,
     "avg": 0.331,
     "ops": 1.062
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "52605",
@@ -100,8 +100,7 @@
    "kboTeam": "HT",
    "playerType": "batter",
    "positions": [
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 2,
@@ -122,7 +121,8 @@
     "so": 103,
     "avg": 0.308,
     "ops": 1.06
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56034",
@@ -153,7 +153,8 @@
     "so": 175,
     "avg": 0.304,
     "ops": 0.967
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "66606",
@@ -163,7 +164,6 @@
    "positions": [
     "RF",
     "CF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -185,7 +185,8 @@
     "so": 86,
     "avg": 0.356,
     "ops": 0.919
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68220",
@@ -213,7 +214,8 @@
     "qs": 20,
     "era": 2.24,
     "whip": 1.04
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64001",
@@ -241,7 +243,8 @@
     "qs": 18,
     "era": 3.28,
     "whip": 1.08
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54529",
@@ -250,7 +253,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "RF",
     "OF"
    ],
@@ -273,7 +275,8 @@
     "so": 65,
     "avg": 0.363,
     "ops": 0.938
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "55633",
@@ -301,7 +304,8 @@
     "qs": 19,
     "era": 3.13,
     "whip": 1.08
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "62404",
@@ -310,7 +314,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -332,7 +335,8 @@
     "so": 71,
     "avg": 0.371,
     "ops": 1.039
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54640",
@@ -360,7 +364,8 @@
     "qs": 20,
     "era": 3.49,
     "whip": 1.16
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "62907",
@@ -368,8 +373,7 @@
    "kboTeam": "NC",
    "playerType": "batter",
    "positions": [
-    "2B",
-    "DH"
+    "2B"
    ],
    "status": "ACTIVE",
    "rank": 11,
@@ -390,7 +394,8 @@
     "so": 72,
     "avg": 0.32,
     "ops": 0.839
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54400",
@@ -419,7 +424,8 @@
     "so": 98,
     "avg": 0.305,
     "ops": 0.894
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "55903",
@@ -447,7 +453,8 @@
     "qs": 16,
     "era": 2.69,
     "whip": 1.05
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "62947",
@@ -456,7 +463,6 @@
    "playerType": "batter",
    "positions": [
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -478,7 +484,8 @@
     "so": 158,
     "avg": 0.303,
     "ops": 0.92
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68050",
@@ -486,7 +493,6 @@
    "kboTeam": "HH",
    "playerType": "batter",
    "positions": [
-    "DH",
     "1B"
    ],
    "status": "ACTIVE",
@@ -508,7 +514,8 @@
     "so": 121,
     "avg": 0.285,
     "ops": 0.882
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69737",
@@ -516,8 +523,7 @@
    "kboTeam": "HH",
    "playerType": "batter",
    "positions": [
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 16,
@@ -538,7 +544,8 @@
     "so": 147,
     "avg": 0.283,
     "ops": 0.865
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52043",
@@ -566,7 +573,11 @@
     "qs": 12,
     "era": 2.31,
     "whip": 1.15
-   }
+   },
+   "replacementOf": "50234",
+   "replacementDate": "2026-04-06",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "54944",
@@ -574,8 +585,7 @@
    "kboTeam": "WO",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 18,
@@ -596,7 +606,8 @@
     "so": 128,
     "avg": 0.297,
     "ops": 0.909
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "56626",
@@ -606,7 +617,6 @@
    "positions": [
     "1B",
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -628,7 +638,8 @@
     "so": 63,
     "avg": 0.327,
     "ops": 0.928
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "54730",
@@ -637,7 +648,6 @@
    "playerType": "batter",
    "positions": [
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -659,7 +669,8 @@
     "so": 104,
     "avg": 0.289,
     "ops": 0.902
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "55268",
@@ -687,7 +698,8 @@
     "qs": 15,
     "era": 3.2,
     "whip": 1.35
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55636",
@@ -718,7 +730,8 @@
     "so": 108,
     "avg": 0.293,
     "ops": 0.801
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51907",
@@ -747,7 +760,8 @@
     "so": 79,
     "avg": 0.28,
     "ops": 0.788
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67893",
@@ -776,7 +790,8 @@
     "so": 84,
     "avg": 0.33,
     "ops": 0.854
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56801",
@@ -804,7 +819,11 @@
     "qs": 13,
     "era": 1.44,
     "whip": 1.0
-   }
+   },
+   "replacementOf": "56841",
+   "replacementDate": "2026-07-08",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "69045",
@@ -832,7 +851,8 @@
     "qs": 14,
     "era": 3.87,
     "whip": 1.11
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "53764",
@@ -863,7 +883,8 @@
     "so": 75,
     "avg": 0.297,
     "ops": 0.832
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68525",
@@ -871,8 +892,7 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 28,
@@ -893,7 +913,8 @@
     "so": 82,
     "avg": 0.306,
     "ops": 0.915
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "72443",
@@ -901,7 +922,6 @@
    "kboTeam": "SS",
    "playerType": "batter",
    "positions": [
-    "DH",
     "LF",
     "OF"
    ],
@@ -924,7 +944,8 @@
     "so": 108,
     "avg": 0.301,
     "ops": 0.849
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62415",
@@ -954,7 +975,8 @@
     "so": 68,
     "avg": 0.288,
     "ops": 0.735
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50030",
@@ -982,7 +1004,8 @@
     "qs": 14,
     "era": 3.15,
     "whip": 1.2
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55130",
@@ -1010,7 +1033,8 @@
     "qs": 16,
     "era": 4.24,
     "whip": 1.26
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "79215",
@@ -1018,7 +1042,6 @@
    "kboTeam": "NC",
    "playerType": "batter",
    "positions": [
-    "DH",
     "RF",
     "OF"
    ],
@@ -1041,7 +1064,8 @@
     "so": 80,
     "avg": 0.301,
     "ops": 0.863
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65933",
@@ -1069,7 +1093,8 @@
     "qs": 15,
     "era": 4.03,
     "whip": 1.33
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53375",
@@ -1097,7 +1122,8 @@
     "qs": 17,
     "era": 3.54,
     "whip": 1.25
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "50500",
@@ -1128,7 +1154,8 @@
     "so": 70,
     "avg": 0.289,
     "ops": 0.702
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56531",
@@ -1156,7 +1183,8 @@
     "qs": 13,
     "era": 4.28,
     "whip": 1.33
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "76715",
@@ -1184,7 +1212,8 @@
     "qs": 11,
     "era": 3.88,
     "whip": 1.16
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64646",
@@ -1213,7 +1242,8 @@
     "so": 78,
     "avg": 0.283,
     "ops": 0.716
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50458",
@@ -1243,7 +1273,8 @@
     "so": 44,
     "avg": 0.315,
     "ops": 0.757
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61101",
@@ -1271,7 +1302,8 @@
     "qs": 13,
     "era": 4.46,
     "whip": 1.34
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67449",
@@ -1302,7 +1334,8 @@
     "so": 49,
     "avg": 0.3,
     "ops": 0.774
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53827",
@@ -1333,7 +1366,8 @@
     "so": 78,
     "avg": 0.283,
     "ops": 0.806
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "52001",
@@ -1342,7 +1376,6 @@
    "playerType": "batter",
    "positions": [
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -1364,7 +1397,8 @@
     "so": 90,
     "avg": 0.298,
     "ops": 0.947
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55239",
@@ -1393,7 +1427,8 @@
     "qs": 13,
     "era": 4.25,
     "whip": 1.29
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "75847",
@@ -1401,8 +1436,7 @@
    "kboTeam": "SK",
    "playerType": "batter",
    "positions": [
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 46,
@@ -1423,7 +1457,8 @@
     "so": 66,
     "avg": 0.306,
     "ops": 1.012
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76290",
@@ -1431,8 +1466,7 @@
    "kboTeam": "KT",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 47,
@@ -1453,7 +1487,8 @@
     "so": 70,
     "avg": 0.286,
     "ops": 0.777
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69517",
@@ -1483,7 +1518,8 @@
     "so": 95,
     "avg": 0.288,
     "ops": 0.814
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62234",
@@ -1512,7 +1548,8 @@
     "so": 78,
     "avg": 0.28,
     "ops": 0.747
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65062",
@@ -1540,7 +1577,8 @@
     "qs": 0,
     "era": 3.22,
     "whip": 1.07
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52764",
@@ -1569,7 +1607,8 @@
     "so": 129,
     "avg": 0.283,
     "ops": 0.82
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55252",
@@ -1577,8 +1616,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "2B",
-    "DH"
+    "2B"
    ],
    "status": "ACTIVE",
    "rank": 52,
@@ -1599,7 +1637,8 @@
     "so": 82,
     "avg": 0.302,
     "ops": 0.853
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68110",
@@ -1609,7 +1648,6 @@
    "positions": [
     "LF",
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -1631,7 +1669,8 @@
     "so": 100,
     "avg": 0.274,
     "ops": 0.85
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65653",
@@ -1661,7 +1700,8 @@
     "so": 156,
     "avg": 0.267,
     "ops": 0.712
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52060",
@@ -1689,7 +1729,8 @@
     "qs": 0,
     "era": 2.48,
     "whip": 1.23
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56459",
@@ -1718,7 +1759,11 @@
     "qs": 9,
     "era": 2.95,
     "whip": 0.96
-   }
+   },
+   "replacementOf": "56464",
+   "replacementDate": "2026-07-11",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "50854",
@@ -1748,7 +1793,8 @@
     "so": 90,
     "avg": 0.25,
     "ops": 0.715
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76232",
@@ -1756,8 +1802,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "C",
-    "DH"
+    "C"
    ],
    "status": "ACTIVE",
    "rank": 58,
@@ -1778,7 +1823,8 @@
     "so": 61,
     "avg": 0.249,
     "ops": 0.797
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51516",
@@ -1806,7 +1852,8 @@
     "qs": 11,
     "era": 4.12,
     "whip": 1.33
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56724",
@@ -1834,7 +1881,8 @@
     "qs": 11,
     "era": 3.98,
     "whip": 1.31
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "53554",
@@ -1843,7 +1891,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -1865,7 +1912,8 @@
     "so": 85,
     "avg": 0.31,
     "ops": 0.795
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52121",
@@ -1874,7 +1922,6 @@
    "playerType": "batter",
    "positions": [
     "1B",
-    "DH",
     "3B"
    ],
    "status": "ACTIVE",
@@ -1896,7 +1943,8 @@
     "so": 98,
     "avg": 0.277,
     "ops": 0.893
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69418",
@@ -1928,7 +1976,8 @@
     "so": 61,
     "avg": 0.265,
     "ops": 0.841
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66291",
@@ -1957,7 +2006,8 @@
     "qs": 0,
     "era": 3.18,
     "whip": 1.28
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56523",
@@ -1985,7 +2035,8 @@
     "qs": 12,
     "era": 4.96,
     "whip": 1.41
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "56840",
@@ -2013,7 +2064,8 @@
     "qs": 9,
     "era": 3.56,
     "whip": 1.18
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51344",
@@ -2043,7 +2095,8 @@
     "so": 67,
     "avg": 0.279,
     "ops": 0.856
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79240",
@@ -2072,7 +2125,8 @@
     "so": 34,
     "avg": 0.33,
     "ops": 0.818
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68341",
@@ -2100,7 +2154,8 @@
     "qs": 7,
     "era": 3.54,
     "whip": 1.28
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50464",
@@ -2128,7 +2183,8 @@
     "qs": 0,
     "era": 2.65,
     "whip": 1.28
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51203",
@@ -2157,7 +2213,8 @@
     "so": 70,
     "avg": 0.278,
     "ops": 0.763
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68205",
@@ -2186,7 +2243,8 @@
     "so": 105,
     "avg": 0.278,
     "ops": 0.707
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67905",
@@ -2218,7 +2276,8 @@
     "so": 60,
     "avg": 0.3,
     "ops": 0.807
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64006",
@@ -2247,7 +2306,8 @@
     "so": 73,
     "avg": 0.264,
     "ops": 0.679
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51551",
@@ -2255,8 +2315,7 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 75,
@@ -2277,7 +2336,8 @@
     "so": 63,
     "avg": 0.287,
     "ops": 0.787
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64350",
@@ -2306,7 +2366,8 @@
     "qs": 10,
     "era": 4.37,
     "whip": 1.42
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56719",
@@ -2334,7 +2395,8 @@
     "qs": 8,
     "era": 3.97,
     "whip": 1.52
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "67539",
@@ -2362,7 +2424,8 @@
     "qs": 11,
     "era": 4.27,
     "whip": 1.44
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69446",
@@ -2390,7 +2453,8 @@
     "qs": 11,
     "era": 4.52,
     "whip": 1.39
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66704",
@@ -2421,7 +2485,8 @@
     "so": 82,
     "avg": 0.269,
     "ops": 0.774
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51897",
@@ -2449,7 +2514,8 @@
     "qs": 0,
     "era": 2.33,
     "whip": 1.11
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56251",
@@ -2458,7 +2524,6 @@
    "playerType": "batter",
    "positions": [
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -2480,7 +2545,8 @@
     "so": 53,
     "avg": 0.287,
     "ops": 0.833
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "78168",
@@ -2488,8 +2554,7 @@
    "kboTeam": "WO",
    "playerType": "batter",
    "positions": [
-    "2B",
-    "DH"
+    "2B"
    ],
    "status": "ACTIVE",
    "rank": 83,
@@ -2510,7 +2575,8 @@
     "so": 49,
     "avg": 0.308,
     "ops": 0.786
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56536",
@@ -2538,7 +2604,8 @@
     "qs": 0,
     "era": 3.66,
     "whip": 1.27
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66609",
@@ -2566,7 +2633,8 @@
     "qs": 0,
     "era": 2.33,
     "whip": 0.8
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68043",
@@ -2594,7 +2662,8 @@
     "qs": 0,
     "era": 3.36,
     "whip": 1.37
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79231",
@@ -2624,7 +2693,8 @@
     "so": 79,
     "avg": 0.253,
     "ops": 0.681
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63342",
@@ -2652,7 +2722,8 @@
     "qs": 0,
     "era": 3.29,
     "whip": 1.38
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54812",
@@ -2681,7 +2752,8 @@
     "so": 81,
     "avg": 0.274,
     "ops": 0.69
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68912",
@@ -2710,7 +2782,8 @@
     "so": 132,
     "avg": 0.251,
     "ops": 0.769
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63260",
@@ -2719,7 +2792,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -2741,7 +2813,8 @@
     "so": 67,
     "avg": 0.294,
     "ops": 0.732
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54263",
@@ -2769,7 +2842,8 @@
     "qs": 0,
     "era": 2.54,
     "whip": 1.18
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56002",
@@ -2797,7 +2871,11 @@
     "qs": 6,
     "era": 2.13,
     "whip": 1.15
-   }
+   },
+   "replacementOf": "56032",
+   "replacementDate": "2026-07-30",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "77637",
@@ -2825,7 +2903,8 @@
     "qs": 2,
     "era": 4.19,
     "whip": 1.44
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "74540",
@@ -2854,7 +2933,8 @@
     "so": 77,
     "avg": 0.267,
     "ops": 0.797
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78224",
@@ -2862,7 +2942,6 @@
    "kboTeam": "SK",
    "playerType": "batter",
    "positions": [
-    "DH",
     "LF",
     "OF"
    ],
@@ -2885,7 +2964,8 @@
     "so": 155,
     "avg": 0.217,
     "ops": 0.738
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56305",
@@ -2894,7 +2974,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -2916,7 +2995,11 @@
     "so": 93,
     "avg": 0.272,
     "ops": 0.812
-   }
+   },
+   "replacementOf": "56322",
+   "replacementDate": "2026-05-18",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "55912",
@@ -2944,7 +3027,11 @@
     "qs": 7,
     "era": 3.59,
     "whip": 1.41
-   }
+   },
+   "replacementOf": "56036",
+   "replacementDate": "2026-06-12",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "63123",
@@ -2974,7 +3061,8 @@
     "so": 70,
     "avg": 0.272,
     "ops": 0.767
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56966",
@@ -3002,7 +3090,8 @@
     "qs": 8,
     "era": 4.78,
     "whip": 1.33
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "50556",
@@ -3030,7 +3119,8 @@
     "qs": 0,
     "era": 3.71,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55348",
@@ -3058,7 +3148,8 @@
     "qs": 7,
     "era": 4.11,
     "whip": 1.25
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "65320",
@@ -3086,7 +3177,8 @@
     "qs": 8,
     "era": 4.68,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79109",
@@ -3115,7 +3207,8 @@
     "so": 93,
     "avg": 0.242,
     "ops": 0.717
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66209",
@@ -3147,7 +3240,8 @@
     "so": 29,
     "avg": 0.323,
     "ops": 0.791
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65586",
@@ -3177,7 +3271,8 @@
     "so": 104,
     "avg": 0.238,
     "ops": 0.764
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68646",
@@ -3185,8 +3280,7 @@
    "kboTeam": "HT",
    "playerType": "batter",
    "positions": [
-    "C",
-    "DH"
+    "C"
    ],
    "status": "ACTIVE",
    "rank": 107,
@@ -3207,7 +3301,8 @@
     "so": 61,
     "avg": 0.281,
     "ops": 0.821
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52415",
@@ -3236,7 +3331,8 @@
     "so": 45,
     "avg": 0.222,
     "ops": 0.792
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78603",
@@ -3244,8 +3340,7 @@
    "kboTeam": "HT",
    "playerType": "batter",
    "positions": [
-    "2B",
-    "DH"
+    "2B"
    ],
    "status": "ACTIVE",
    "rank": 109,
@@ -3266,7 +3361,8 @@
     "so": 50,
     "avg": 0.285,
     "ops": 0.733
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69102",
@@ -3274,8 +3370,7 @@
    "kboTeam": "LG",
    "playerType": "batter",
    "positions": [
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 110,
@@ -3296,7 +3391,8 @@
     "so": 83,
     "avg": 0.258,
     "ops": 0.744
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69041",
@@ -3324,7 +3420,8 @@
     "qs": 0,
     "era": 3.57,
     "whip": 1.3
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56036",
@@ -3352,7 +3449,8 @@
     "qs": 5,
     "era": 3.16,
     "whip": 1.32
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "68830",
@@ -3380,7 +3478,8 @@
     "qs": 0,
     "era": 2.28,
     "whip": 1.16
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56103",
@@ -3408,7 +3507,11 @@
     "qs": 5,
     "era": 4.05,
     "whip": 1.03
-   }
+   },
+   "replacementOf": "56146",
+   "replacementDate": "2026-07-22",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "53036",
@@ -3439,7 +3542,8 @@
     "so": 39,
     "avg": 0.338,
     "ops": 0.817
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67143",
@@ -3467,7 +3571,8 @@
     "qs": 0,
     "era": 3.22,
     "whip": 1.55
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79365",
@@ -3496,7 +3601,8 @@
     "so": 97,
     "avg": 0.225,
     "ops": 0.727
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50820",
@@ -3525,7 +3631,8 @@
     "so": 110,
     "avg": 0.248,
     "ops": 0.749
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54610",
@@ -3553,7 +3660,8 @@
     "qs": 0,
     "era": 3.47,
     "whip": 1.3
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64021",
@@ -3581,7 +3689,8 @@
     "qs": 11,
     "era": 4.64,
     "whip": 1.51
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51865",
@@ -3610,7 +3719,8 @@
     "so": 65,
     "avg": 0.268,
     "ops": 0.729
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56911",
@@ -3639,7 +3749,8 @@
     "qs": 9,
     "era": 5.03,
     "whip": 1.52
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "68507",
@@ -3670,7 +3781,8 @@
     "so": 50,
     "avg": 0.285,
     "ops": 0.665
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51868",
@@ -3700,7 +3812,8 @@
     "so": 43,
     "avg": 0.272,
     "ops": 0.812
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "60558",
@@ -3732,7 +3845,8 @@
     "so": 72,
     "avg": 0.252,
     "ops": 0.711
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79608",
@@ -3740,7 +3854,6 @@
    "kboTeam": "WO",
    "playerType": "batter",
    "positions": [
-    "DH",
     "2B",
     "1B"
    ],
@@ -3763,7 +3876,8 @@
     "so": 65,
     "avg": 0.259,
     "ops": 0.707
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51528",
@@ -3792,7 +3906,8 @@
     "so": 67,
     "avg": 0.267,
     "ops": 0.734
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50707",
@@ -3824,7 +3939,8 @@
     "so": 29,
     "avg": 0.325,
     "ops": 0.828
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69992",
@@ -3855,7 +3971,8 @@
     "so": 48,
     "avg": 0.262,
     "ops": 0.622
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56032",
@@ -3883,7 +4000,8 @@
     "qs": 9,
     "era": 4.88,
     "whip": 1.45
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "56950",
@@ -3891,8 +4009,7 @@
    "kboTeam": "NC",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 131,
@@ -3913,7 +4030,9 @@
     "so": 63,
     "avg": 0.254,
     "ops": 0.75
-   }
+   },
+   "replacementDate": "2026-07-01",
+   "playerOrigin": "foreign"
   },
   {
    "id": "51003",
@@ -3943,7 +4062,8 @@
     "so": 77,
     "avg": 0.268,
     "ops": 0.745
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79402",
@@ -3972,7 +4092,8 @@
     "so": 60,
     "avg": 0.282,
     "ops": 0.704
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64346",
@@ -4004,7 +4125,8 @@
     "so": 93,
     "avg": 0.246,
     "ops": 0.726
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53312",
@@ -4033,7 +4155,8 @@
     "so": 103,
     "avg": 0.268,
     "ops": 0.715
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51154",
@@ -4062,7 +4185,8 @@
     "qs": 0,
     "era": 3.84,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50054",
@@ -4094,7 +4218,8 @@
     "so": 40,
     "avg": 0.283,
     "ops": 0.724
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64004",
@@ -4103,7 +4228,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -4125,7 +4249,8 @@
     "so": 69,
     "avg": 0.285,
     "ops": 0.676
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56236",
@@ -4133,8 +4258,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 139,
@@ -4155,7 +4279,11 @@
     "so": 41,
     "avg": 0.289,
     "ops": 0.874
-   }
+   },
+   "replacementOf": "56251",
+   "replacementDate": "2026-07-02",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "56348",
@@ -4183,7 +4311,8 @@
     "qs": 0,
     "era": 5.19,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "78548",
@@ -4191,7 +4320,6 @@
    "kboTeam": "KT",
    "playerType": "batter",
    "positions": [
-    "DH",
     "C"
    ],
    "status": "ACTIVE",
@@ -4213,7 +4341,8 @@
     "so": 66,
     "avg": 0.203,
     "ops": 0.777
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56464",
@@ -4241,7 +4370,8 @@
     "qs": 7,
     "era": 4.86,
     "whip": 1.39
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "50709",
@@ -4271,7 +4401,8 @@
     "so": 42,
     "avg": 0.23,
     "ops": 0.804
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62869",
@@ -4299,7 +4430,8 @@
     "qs": 0,
     "era": 3.45,
     "whip": 1.42
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56613",
@@ -4307,8 +4439,7 @@
    "kboTeam": "HT",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 145,
@@ -4329,7 +4460,10 @@
     "so": 25,
     "avg": 0.264,
     "ops": 0.861
-   }
+   },
+   "replacementDate": "2026-05-05",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "65516",
@@ -4358,7 +4492,8 @@
     "qs": 3,
     "era": 2.92,
     "whip": 1.48
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52348",
@@ -4388,7 +4523,8 @@
     "so": 90,
     "avg": 0.237,
     "ops": 0.712
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53892",
@@ -4417,7 +4553,8 @@
     "qs": 3,
     "era": 5.61,
     "whip": 1.46
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63950",
@@ -4446,7 +4583,8 @@
     "qs": 0,
     "era": 4.02,
     "whip": 1.45
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50204",
@@ -4477,7 +4615,8 @@
     "so": 47,
     "avg": 0.27,
     "ops": 0.7
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65898",
@@ -4486,7 +4625,6 @@
    "playerType": "batter",
    "positions": [
     "3B",
-    "DH",
     "1B"
    ],
    "status": "ACTIVE",
@@ -4508,7 +4646,8 @@
     "so": 78,
     "avg": 0.253,
     "ops": 0.739
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62528",
@@ -4536,7 +4675,8 @@
     "qs": 0,
     "era": 4.91,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68362",
@@ -4568,7 +4708,8 @@
     "so": 62,
     "avg": 0.283,
     "ops": 0.734
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56212",
@@ -4597,7 +4738,11 @@
     "qs": 0,
     "era": 3.21,
     "whip": 1.29
-   }
+   },
+   "replacementOf": "56218",
+   "replacementDate": "2026-05-29",
+   "replacementType": "permanent",
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "50859",
@@ -4626,7 +4771,8 @@
     "qs": 5,
     "era": 5.58,
     "whip": 1.47
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64995",
@@ -4654,7 +4800,8 @@
     "qs": 0,
     "era": 4.93,
     "whip": 1.42
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "75867",
@@ -4682,7 +4829,8 @@
     "qs": 0,
     "era": 4.94,
     "whip": 1.58
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79192",
@@ -4711,7 +4859,8 @@
     "so": 34,
     "avg": 0.292,
     "ops": 0.792
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68415",
@@ -4740,7 +4889,8 @@
     "qs": 4,
     "era": 5.0,
     "whip": 1.51
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62360",
@@ -4768,7 +4918,8 @@
     "qs": 0,
     "era": 2.48,
     "whip": 1.02
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69100",
@@ -4799,7 +4950,8 @@
     "so": 49,
     "avg": 0.278,
     "ops": 0.664
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52641",
@@ -4828,7 +4980,8 @@
     "qs": 5,
     "era": 5.03,
     "whip": 1.49
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56637",
@@ -4859,7 +5012,8 @@
     "so": 16,
     "avg": 0.265,
     "ops": 0.716
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55455",
@@ -4887,7 +5041,8 @@
     "qs": 0,
     "era": 2.25,
     "whip": 1.66
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65703",
@@ -4917,7 +5072,8 @@
     "so": 59,
     "avg": 0.263,
     "ops": 0.65
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67609",
@@ -4949,7 +5105,8 @@
     "so": 29,
     "avg": 0.292,
     "ops": 0.749
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68106",
@@ -4980,7 +5137,8 @@
     "so": 52,
     "avg": 0.244,
     "ops": 0.833
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69969",
@@ -5008,7 +5166,8 @@
     "qs": 0,
     "era": 5.43,
     "whip": 1.54
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53609",
@@ -5036,7 +5195,8 @@
     "qs": 0,
     "era": 2.81,
     "whip": 1.34
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "77211",
@@ -5065,7 +5225,8 @@
     "qs": 0,
     "era": 4.2,
     "whip": 1.18
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52902",
@@ -5093,7 +5254,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 1.48
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67119",
@@ -5121,7 +5283,8 @@
     "qs": 0,
     "era": 1.57,
     "whip": 0.96
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56754",
@@ -5153,7 +5316,8 @@
     "so": 23,
     "avg": 0.265,
     "ops": 0.661
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68700",
@@ -5184,7 +5348,8 @@
     "so": 40,
     "avg": 0.269,
     "ops": 0.677
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67703",
@@ -5212,7 +5377,8 @@
     "qs": 0,
     "era": 4.8,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63963",
@@ -5243,7 +5409,8 @@
     "so": 48,
     "avg": 0.233,
     "ops": 0.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64504",
@@ -5274,7 +5441,8 @@
     "so": 48,
     "avg": 0.285,
     "ops": 0.701
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65207",
@@ -5303,7 +5471,8 @@
     "so": 61,
     "avg": 0.251,
     "ops": 0.605
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66108",
@@ -5334,7 +5503,8 @@
     "so": 108,
     "avg": 0.239,
     "ops": 0.66
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67421",
@@ -5362,7 +5532,8 @@
     "qs": 0,
     "era": 2.45,
     "whip": 1.23
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56460",
@@ -5391,7 +5562,8 @@
     "qs": 1,
     "era": 4.5,
     "whip": 1.39
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54843",
@@ -5420,7 +5592,11 @@
     "qs": 2,
     "era": 4.75,
     "whip": 1.38
-   }
+   },
+   "replacementOf": "56632",
+   "replacementDate": "2026-05-28",
+   "replacementType": "permanent",
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "78122",
@@ -5449,7 +5625,8 @@
     "so": 26,
     "avg": 0.252,
     "ops": 0.711
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69047",
@@ -5477,7 +5654,8 @@
     "qs": 0,
     "era": 4.37,
     "whip": 1.61
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69645",
@@ -5505,7 +5683,8 @@
     "qs": 0,
     "era": 3.38,
     "whip": 1.24
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62934",
@@ -5536,7 +5715,8 @@
     "so": 27,
     "avg": 0.261,
     "ops": 0.764
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54768",
@@ -5564,7 +5744,8 @@
     "qs": 0,
     "era": 4.31,
     "whip": 1.56
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66706",
@@ -5595,7 +5776,8 @@
     "so": 19,
     "avg": 0.286,
     "ops": 0.959
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55767",
@@ -5625,7 +5807,8 @@
     "so": 37,
     "avg": 0.248,
     "ops": 0.745
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64022",
@@ -5654,7 +5837,8 @@
     "so": 40,
     "avg": 0.267,
     "ops": 0.744
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55897",
@@ -5685,7 +5869,8 @@
     "so": 18,
     "avg": 0.235,
     "ops": 0.672
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66864",
@@ -5716,7 +5901,8 @@
     "so": 66,
     "avg": 0.227,
     "ops": 0.623
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52568",
@@ -5746,7 +5932,8 @@
     "so": 49,
     "avg": 0.238,
     "ops": 0.646
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56011",
@@ -5775,7 +5962,8 @@
     "qs": 0,
     "era": 5.9,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "68119",
@@ -5805,7 +5993,8 @@
     "so": 29,
     "avg": 0.284,
     "ops": 0.692
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64861",
@@ -5833,7 +6022,8 @@
     "qs": 0,
     "era": 3.13,
     "whip": 1.2
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52634",
@@ -5862,7 +6052,8 @@
     "so": 42,
     "avg": 0.267,
     "ops": 0.78
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "60768",
@@ -5890,7 +6081,8 @@
     "qs": 0,
     "era": 2.55,
     "whip": 1.19
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51013",
@@ -5921,7 +6113,8 @@
     "so": 16,
     "avg": 0.288,
     "ops": 0.757
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52809",
@@ -5950,7 +6143,8 @@
     "qs": 0,
     "era": 5.56,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "73211",
@@ -5978,7 +6172,8 @@
     "qs": 0,
     "era": 4.72,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64115",
@@ -6008,7 +6203,8 @@
     "so": 39,
     "avg": 0.204,
     "ops": 0.709
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51526",
@@ -6036,7 +6232,8 @@
     "qs": 0,
     "era": 5.3,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50662",
@@ -6064,7 +6261,8 @@
     "qs": 0,
     "era": 6.12,
     "whip": 1.46
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68260",
@@ -6092,7 +6290,8 @@
     "qs": 0,
     "era": 4.67,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61404",
@@ -6123,7 +6322,8 @@
     "so": 18,
     "avg": 0.294,
     "ops": 0.743
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52765",
@@ -6154,7 +6354,8 @@
     "so": 24,
     "avg": 0.269,
     "ops": 0.813
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51996",
@@ -6185,7 +6386,8 @@
     "so": 13,
     "avg": 0.321,
     "ops": 0.79
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64101",
@@ -6217,7 +6419,8 @@
     "so": 28,
     "avg": 0.268,
     "ops": 0.657
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50167",
@@ -6247,7 +6450,8 @@
     "so": 21,
     "avg": 0.245,
     "ops": 0.729
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69804",
@@ -6278,7 +6482,8 @@
     "so": 22,
     "avg": 0.215,
     "ops": 0.54
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50208",
@@ -6308,7 +6513,8 @@
     "so": 34,
     "avg": 0.246,
     "ops": 0.724
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56712",
@@ -6336,7 +6542,8 @@
     "qs": 5,
     "era": 4.92,
     "whip": 1.47
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "68856",
@@ -6365,7 +6572,8 @@
     "qs": 0,
     "era": 4.91,
     "whip": 1.47
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62700",
@@ -6395,7 +6603,8 @@
     "so": 63,
     "avg": 0.249,
     "ops": 0.653
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56168",
@@ -6423,7 +6632,11 @@
     "qs": 0,
     "era": 3.8,
     "whip": 1.18
-   }
+   },
+   "replacementOf": "55348",
+   "replacementDate": "2026-08-15",
+   "replacementType": "permanent",
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "63722",
@@ -6452,7 +6665,8 @@
     "so": 83,
     "avg": 0.234,
     "ops": 0.6
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69360",
@@ -6480,7 +6694,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.31
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50106",
@@ -6508,7 +6723,8 @@
     "qs": 0,
     "era": 0.75,
     "whip": 0.83
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55167",
@@ -6536,7 +6752,8 @@
     "qs": 0,
     "era": 4.17,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53029",
@@ -6564,7 +6781,8 @@
     "qs": 0,
     "era": 3.12,
     "whip": 1.27
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "79456",
@@ -6593,7 +6811,8 @@
     "so": 16,
     "avg": 0.27,
     "ops": 0.65
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66614",
@@ -6624,7 +6843,8 @@
     "so": 46,
     "avg": 0.229,
     "ops": 0.589
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67644",
@@ -6633,7 +6853,6 @@
    "playerType": "batter",
    "positions": [
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -6655,7 +6874,8 @@
     "so": 12,
     "avg": 0.293,
     "ops": 0.757
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "73117",
@@ -6683,7 +6903,8 @@
     "qs": 0,
     "era": 3.35,
     "whip": 1.26
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50996",
@@ -6714,7 +6935,8 @@
     "so": 32,
     "avg": 0.224,
     "ops": 0.613
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53919",
@@ -6743,7 +6965,8 @@
     "qs": 0,
     "era": 2.86,
     "whip": 1.88
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65117",
@@ -6772,7 +6995,8 @@
     "qs": 0,
     "era": 5.19,
     "whip": 1.53
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63512",
@@ -6800,7 +7024,8 @@
     "qs": 0,
     "era": 4.1,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78135",
@@ -6810,7 +7035,6 @@
    "positions": [
     "LF",
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -6832,7 +7056,8 @@
     "so": 55,
     "avg": 0.207,
     "ops": 0.644
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66657",
@@ -6863,7 +7088,8 @@
     "so": 31,
     "avg": 0.241,
     "ops": 0.676
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55121",
@@ -6892,7 +7118,8 @@
     "qs": 0,
     "era": 3.79,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52591",
@@ -6923,7 +7150,8 @@
     "so": 83,
     "avg": 0.231,
     "ops": 0.652
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52504",
@@ -6954,7 +7182,8 @@
     "so": 10,
     "avg": 0.194,
     "ops": 0.52
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52992",
@@ -6982,7 +7211,8 @@
     "qs": 0,
     "era": 2.78,
     "whip": 1.23
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56632",
@@ -7012,7 +7242,8 @@
     "so": 14,
     "avg": 0.256,
     "ops": 0.644
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "64153",
@@ -7020,8 +7251,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "1B",
-    "DH"
+    "1B"
    ],
    "status": "ACTIVE",
    "rank": 237,
@@ -7042,7 +7272,8 @@
     "so": 51,
     "avg": 0.217,
     "ops": 0.646
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56503",
@@ -7070,7 +7301,11 @@
     "qs": 0,
     "era": 6.11,
     "whip": 1.5
-   }
+   },
+   "replacementOf": "56548",
+   "replacementDate": "2026-06-18",
+   "replacementType": "permanent",
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "62332",
@@ -7099,7 +7334,8 @@
     "so": 11,
     "avg": 0.297,
     "ops": 0.82
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76267",
@@ -7108,8 +7344,7 @@
    "playerType": "batter",
    "positions": [
     "1B",
-    "3B",
-    "DH"
+    "3B"
    ],
    "status": "ACTIVE",
    "rank": 240,
@@ -7130,7 +7365,8 @@
     "so": 41,
     "avg": 0.229,
     "ops": 0.64
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65060",
@@ -7158,7 +7394,8 @@
     "qs": 0,
     "era": 4.25,
     "whip": 1.42
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64166",
@@ -7188,7 +7425,8 @@
     "so": 37,
     "avg": 0.214,
     "ops": 0.59
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65616",
@@ -7216,7 +7454,8 @@
     "qs": 0,
     "era": 4.74,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50150",
@@ -7249,7 +7488,8 @@
     "so": 39,
     "avg": 0.212,
     "ops": 0.624
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68089",
@@ -7278,7 +7518,8 @@
     "so": 12,
     "avg": 0.293,
     "ops": 0.739
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62802",
@@ -7309,7 +7550,8 @@
     "so": 44,
     "avg": 0.23,
     "ops": 0.589
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69442",
@@ -7338,7 +7580,8 @@
     "so": 32,
     "avg": 0.234,
     "ops": 0.677
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67207",
@@ -7370,7 +7613,8 @@
     "so": 39,
     "avg": 0.2,
     "ops": 0.52
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56904",
@@ -7399,7 +7643,8 @@
     "so": 3,
     "avg": 0.2,
     "ops": 0.533
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52103",
@@ -7431,7 +7676,8 @@
     "so": 4,
     "avg": 0.087,
     "ops": 0.217
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53259",
@@ -7460,7 +7706,8 @@
     "qs": 0,
     "era": 4.3,
     "whip": 1.39
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51948",
@@ -7488,7 +7735,8 @@
     "qs": 0,
     "era": 3.81,
     "whip": 1.69
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62931",
@@ -7518,7 +7766,8 @@
     "so": 49,
     "avg": 0.213,
     "ops": 0.634
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54214",
@@ -7548,7 +7797,8 @@
     "so": 0,
     "avg": 1.0,
     "ops": 2.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "60146",
@@ -7576,7 +7826,8 @@
     "qs": 0,
     "era": 6.02,
     "whip": 1.92
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51762",
@@ -7605,7 +7856,8 @@
     "so": 6,
     "avg": 0.275,
     "ops": 0.783
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69238",
@@ -7635,7 +7887,8 @@
     "so": 32,
     "avg": 0.218,
     "ops": 0.589
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56813",
@@ -7665,7 +7918,10 @@
     "so": 22,
     "avg": 0.175,
     "ops": 0.659
-   }
+   },
+   "replacementDate": "2026-07-16",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "50357",
@@ -7697,7 +7953,8 @@
     "so": 53,
     "avg": 0.212,
     "ops": 0.643
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52628",
@@ -7727,7 +7984,8 @@
     "so": 11,
     "avg": 0.241,
     "ops": 0.768
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69636",
@@ -7756,7 +8014,8 @@
     "so": 22,
     "avg": 0.205,
     "ops": 0.715
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55530",
@@ -7785,7 +8044,8 @@
     "so": 13,
     "avg": 0.29,
     "ops": 0.74
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68868",
@@ -7815,7 +8075,8 @@
     "so": 10,
     "avg": 0.238,
     "ops": 0.73
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68504",
@@ -7844,7 +8105,8 @@
     "so": 18,
     "avg": 0.234,
     "ops": 0.706
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52807",
@@ -7875,7 +8137,8 @@
     "so": 27,
     "avg": 0.236,
     "ops": 0.629
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50903",
@@ -7905,7 +8168,8 @@
     "so": 11,
     "avg": 0.244,
     "ops": 0.702
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56146",
@@ -7933,7 +8197,11 @@
     "qs": 0,
     "era": 3.63,
     "whip": 1.33
-   }
+   },
+   "replacementOf": "55146",
+   "replacementDate": "2026-06-03",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "61145",
@@ -7961,7 +8229,8 @@
     "qs": 0,
     "era": 3.29,
     "whip": 1.35
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56949",
@@ -7992,7 +8261,8 @@
     "so": 15,
     "avg": 0.214,
     "ops": 0.623
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56793",
@@ -8021,7 +8291,8 @@
     "so": 1,
     "avg": 0.25,
     "ops": 0.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55563",
@@ -8050,7 +8321,8 @@
     "so": 5,
     "avg": 0.364,
     "ops": 0.962
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56005",
@@ -8080,7 +8352,8 @@
     "so": 1,
     "avg": 0.286,
     "ops": 1.286
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50902",
@@ -8111,7 +8384,8 @@
     "so": 33,
     "avg": 0.213,
     "ops": 0.601
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69995",
@@ -8142,7 +8416,8 @@
     "so": 35,
     "avg": 0.206,
     "ops": 0.578
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64468",
@@ -8172,7 +8447,8 @@
     "so": 22,
     "avg": 0.189,
     "ops": 0.591
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55502",
@@ -8180,7 +8456,6 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "DH",
     "LF",
     "OF"
    ],
@@ -8203,7 +8478,8 @@
     "so": 10,
     "avg": 0.195,
     "ops": 0.697
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69727",
@@ -8233,7 +8509,8 @@
     "so": 27,
     "avg": 0.198,
     "ops": 0.583
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51991",
@@ -8264,7 +8541,8 @@
     "so": 19,
     "avg": 0.273,
     "ops": 0.655
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51407",
@@ -8293,7 +8571,8 @@
     "so": 5,
     "avg": 0.333,
     "ops": 0.867
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51867",
@@ -8321,7 +8600,8 @@
     "qs": 5,
     "era": 6.38,
     "whip": 1.73
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51417",
@@ -8351,7 +8631,8 @@
     "so": 15,
     "avg": 0.212,
     "ops": 0.642
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67954",
@@ -8379,7 +8660,8 @@
     "qs": 0,
     "era": 6.15,
     "whip": 2.01
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50092",
@@ -8409,7 +8691,8 @@
     "so": 7,
     "avg": 0.25,
     "ops": 0.857
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69766",
@@ -8439,7 +8722,8 @@
     "so": 1,
     "avg": 0.4,
     "ops": 1.1
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54795",
@@ -8468,7 +8752,8 @@
     "so": 25,
     "avg": 0.192,
     "ops": 0.584
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56708",
@@ -8496,7 +8781,8 @@
     "hbp": 0,
     "sb": 0,
     "so": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68904",
@@ -8525,7 +8811,8 @@
     "so": 15,
     "avg": 0.217,
     "ops": 0.681
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52514",
@@ -8555,7 +8842,8 @@
     "so": 15,
     "avg": 0.188,
     "ops": 0.577
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56337",
@@ -8583,7 +8871,8 @@
     "qs": 0,
     "era": 4.4,
     "whip": 1.49
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52516",
@@ -8614,7 +8903,8 @@
     "so": 20,
     "avg": 0.22,
     "ops": 0.66
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76118",
@@ -8642,7 +8932,8 @@
     "qs": 0,
     "era": 6.19,
     "whip": 1.58
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52154",
@@ -8671,7 +8962,8 @@
     "so": 52,
     "avg": 0.212,
     "ops": 0.577
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64007",
@@ -8700,7 +8992,8 @@
     "so": 2,
     "avg": 0.25,
     "ops": 0.875
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55417",
@@ -8730,7 +9023,8 @@
     "so": 0,
     "avg": 0.5,
     "ops": 1.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66112",
@@ -8759,7 +9053,8 @@
     "so": 13,
     "avg": 0.241,
     "ops": 0.544
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56402",
@@ -8787,7 +9082,10 @@
     "qs": 2,
     "era": 4.8,
     "whip": 1.57
-   }
+   },
+   "replacementDate": "2026-07-22",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "55610",
@@ -8816,7 +9114,8 @@
     "qs": 2,
     "era": 4.99,
     "whip": 1.59
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53562",
@@ -8844,7 +9143,8 @@
     "qs": 0,
     "era": 2.74,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56760",
@@ -8873,7 +9173,10 @@
     "qs": 0,
     "era": 4.79,
     "whip": 1.26
-   }
+   },
+   "replacementDate": "2026-04-04",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "53404",
@@ -8904,7 +9207,8 @@
     "so": 20,
     "avg": 0.226,
     "ops": 0.594
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "77532",
@@ -8912,7 +9216,6 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "DH",
     "LF",
     "RF",
     "OF"
@@ -8936,7 +9239,8 @@
     "so": 34,
     "avg": 0.236,
     "ops": 0.581
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55339",
@@ -8965,7 +9269,8 @@
     "so": 16,
     "avg": 0.267,
     "ops": 0.66
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50657",
@@ -8996,7 +9301,8 @@
     "so": 34,
     "avg": 0.192,
     "ops": 0.536
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69403",
@@ -9026,7 +9332,8 @@
     "so": 29,
     "avg": 0.173,
     "ops": 0.512
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55370",
@@ -9055,7 +9362,8 @@
     "so": 19,
     "avg": 0.175,
     "ops": 0.636
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53568",
@@ -9084,7 +9392,8 @@
     "so": 2,
     "avg": 0.333,
     "ops": 0.667
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56595",
@@ -9114,7 +9423,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52804",
@@ -9143,7 +9453,8 @@
     "so": 1,
     "avg": 0.5,
     "ops": 1.167
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69508",
@@ -9173,7 +9484,8 @@
     "so": 8,
     "avg": 0.211,
     "ops": 0.566
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50007",
@@ -9202,7 +9514,8 @@
     "so": 1,
     "avg": 0.5,
     "ops": 1.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62754",
@@ -9230,7 +9543,8 @@
     "qs": 0,
     "era": 4.74,
     "whip": 1.32
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68743",
@@ -9259,7 +9573,8 @@
     "so": 12,
     "avg": 0.216,
     "ops": 0.567
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54236",
@@ -9288,7 +9603,8 @@
     "so": 7,
     "avg": 0.182,
     "ops": 0.545
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53344",
@@ -9317,7 +9633,8 @@
     "so": 23,
     "avg": 0.198,
     "ops": 0.604
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55394",
@@ -9346,7 +9663,8 @@
     "qs": 0,
     "era": 5.71,
     "whip": 1.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54219",
@@ -9375,7 +9693,8 @@
     "so": 0,
     "avg": 0.333,
     "ops": 0.667
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50901",
@@ -9404,7 +9723,8 @@
     "so": 1,
     "avg": 0.5,
     "ops": 1.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62895",
@@ -9413,7 +9733,6 @@
    "playerType": "batter",
    "positions": [
     "RF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -9435,7 +9754,8 @@
     "so": 47,
     "avg": 0.213,
     "ops": 0.613
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64340",
@@ -9465,7 +9785,8 @@
     "so": 23,
     "avg": 0.208,
     "ops": 0.597
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53400",
@@ -9494,7 +9815,8 @@
     "so": 4,
     "avg": 0.286,
     "ops": 0.619
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63257",
@@ -9502,7 +9824,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "DH"
+    "Util"
    ],
    "status": "ACTIVE",
    "rank": 321,
@@ -9523,7 +9845,8 @@
     "so": 21,
     "avg": 0.208,
     "ops": 0.655
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55631",
@@ -9550,7 +9873,8 @@
     "hbp": 0,
     "sb": 0,
     "so": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56932",
@@ -9579,7 +9903,8 @@
     "so": 1,
     "avg": 0.333,
     "ops": 0.833
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50600",
@@ -9608,7 +9933,8 @@
     "so": 6,
     "avg": 0.208,
     "ops": 0.53
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69064",
@@ -9637,7 +9963,8 @@
     "so": 0,
     "avg": 0.25,
     "ops": 0.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53058",
@@ -9665,7 +9992,8 @@
     "hbp": 0,
     "sb": 0,
     "so": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69428",
@@ -9692,7 +10020,8 @@
     "hbp": 0,
     "sb": 0,
     "so": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "75125",
@@ -9719,7 +10048,8 @@
     "hbp": 0,
     "sb": 0,
     "so": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65132",
@@ -9748,7 +10078,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55798",
@@ -9777,7 +10108,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.333
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55393",
@@ -9806,7 +10138,8 @@
     "so": 65,
     "avg": 0.176,
     "ops": 0.624
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55509",
@@ -9835,7 +10168,8 @@
     "so": 21,
     "avg": 0.262,
     "ops": 0.605
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67006",
@@ -9865,7 +10199,8 @@
     "so": 4,
     "avg": 0.0,
     "ops": 0.167
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54156",
@@ -9894,7 +10229,8 @@
     "so": 3,
     "avg": 0.2,
     "ops": 0.685
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53989",
@@ -9923,7 +10259,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55005",
@@ -9952,7 +10289,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55435",
@@ -9981,7 +10319,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76313",
@@ -10010,7 +10349,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76802",
@@ -10039,7 +10379,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65040",
@@ -10069,7 +10410,8 @@
     "so": 7,
     "avg": 0.136,
     "ops": 0.527
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56952",
@@ -10098,7 +10440,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55894",
@@ -10127,7 +10470,8 @@
     "so": 2,
     "avg": 0.2,
     "ops": 0.633
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53705",
@@ -10156,7 +10500,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61102",
@@ -10164,8 +10509,7 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "C",
-    "DH"
+    "C"
    ],
    "status": "ACTIVE",
    "rank": 344,
@@ -10186,7 +10530,8 @@
     "so": 31,
     "avg": 0.221,
     "ops": 0.586
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54097",
@@ -10215,7 +10560,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.333
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51460",
@@ -10243,7 +10589,8 @@
     "qs": 0,
     "era": 2.25,
     "whip": 1.69
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55438",
@@ -10273,7 +10620,8 @@
     "so": 14,
     "avg": 0.245,
     "ops": 0.588
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68518",
@@ -10302,7 +10650,8 @@
     "so": 3,
     "avg": 0.2,
     "ops": 0.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52769",
@@ -10331,7 +10680,8 @@
     "so": 8,
     "avg": 0.211,
     "ops": 0.566
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56807",
@@ -10361,7 +10711,8 @@
     "so": 5,
     "avg": 0.182,
     "ops": 0.49
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61666",
@@ -10389,7 +10740,8 @@
     "qs": 0,
     "era": 6.68,
     "whip": 1.89
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52424",
@@ -10419,7 +10771,8 @@
     "so": 2,
     "avg": 0.167,
     "ops": 0.333
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52305",
@@ -10449,7 +10802,8 @@
     "so": 9,
     "avg": 0.204,
     "ops": 0.536
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66409",
@@ -10479,7 +10833,8 @@
     "so": 10,
     "avg": 0.056,
     "ops": 0.426
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56326",
@@ -10508,7 +10863,8 @@
     "so": 9,
     "avg": 0.224,
     "ops": 0.57
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51303",
@@ -10537,7 +10893,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66162",
@@ -10567,7 +10924,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64793",
@@ -10596,7 +10954,8 @@
     "so": 0,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54394",
@@ -10625,7 +10984,8 @@
     "so": 8,
     "avg": 0.233,
     "ops": 0.59
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66354",
@@ -10654,7 +11014,8 @@
     "so": 6,
     "avg": 0.227,
     "ops": 0.519
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51100",
@@ -10686,7 +11047,8 @@
     "so": 26,
     "avg": 0.2,
     "ops": 0.495
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53296",
@@ -10715,7 +11077,8 @@
     "so": 49,
     "avg": 0.202,
     "ops": 0.558
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "77564",
@@ -10744,7 +11107,8 @@
     "so": 7,
     "avg": 0.138,
     "ops": 0.541
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62884",
@@ -10752,7 +11116,7 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "DH"
+    "Util"
    ],
    "status": "ACTIVE",
    "rank": 364,
@@ -10773,7 +11137,8 @@
     "so": 4,
     "avg": 0.182,
     "ops": 0.49
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67807",
@@ -10802,7 +11167,8 @@
     "so": 4,
     "avg": 0.2,
     "ops": 0.477
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68463",
@@ -10832,7 +11198,8 @@
     "so": 4,
     "avg": 0.143,
     "ops": 0.286
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56909",
@@ -10862,7 +11229,8 @@
     "so": 29,
     "avg": 0.189,
     "ops": 0.594
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55855",
@@ -10890,7 +11258,8 @@
     "qs": 3,
     "era": 4.11,
     "whip": 1.7
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "50108",
@@ -10920,7 +11289,8 @@
     "so": 2,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56563",
@@ -10949,7 +11319,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67005",
@@ -10979,7 +11350,8 @@
     "so": 3,
     "avg": 0.125,
     "ops": 0.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63248",
@@ -11008,7 +11380,8 @@
     "qs": 0,
     "era": 6.19,
     "whip": 1.47
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53865",
@@ -11038,7 +11411,8 @@
     "so": 10,
     "avg": 0.167,
     "ops": 0.417
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66662",
@@ -11067,7 +11441,8 @@
     "so": 11,
     "avg": 0.154,
     "ops": 0.522
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51764",
@@ -11096,7 +11471,8 @@
     "so": 3,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64560",
@@ -11126,7 +11502,8 @@
     "so": 2,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53893",
@@ -11155,7 +11532,8 @@
     "so": 3,
     "avg": 0.1,
     "ops": 0.282
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69105",
@@ -11184,7 +11562,8 @@
     "so": 3,
     "avg": 0.0,
     "ops": 0.167
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54166",
@@ -11214,7 +11593,8 @@
     "so": 5,
     "avg": 0.143,
     "ops": 0.286
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51903",
@@ -11243,7 +11623,8 @@
     "so": 4,
     "avg": 0.125,
     "ops": 0.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55534",
@@ -11273,7 +11654,8 @@
     "so": 3,
     "avg": 0.125,
     "ops": 0.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56338",
@@ -11303,7 +11685,8 @@
     "so": 19,
     "avg": 0.128,
     "ops": 0.411
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51994",
@@ -11331,7 +11714,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51298",
@@ -11360,7 +11744,8 @@
     "so": 2,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51302",
@@ -11389,7 +11774,8 @@
     "so": 2,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69825",
@@ -11419,7 +11805,8 @@
     "so": 1,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52202",
@@ -11447,7 +11834,8 @@
     "qs": 0,
     "era": 3.65,
     "whip": 1.58
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65048",
@@ -11475,7 +11863,8 @@
     "qs": 0,
     "era": 5.7,
     "whip": 1.55
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50868",
@@ -11483,7 +11872,7 @@
    "kboTeam": "SK",
    "playerType": "batter",
    "positions": [
-    "DH"
+    "Util"
    ],
    "status": "ACTIVE",
    "rank": 389,
@@ -11504,7 +11893,8 @@
     "so": 4,
     "avg": 0.16,
     "ops": 0.472
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54307",
@@ -11534,7 +11924,8 @@
     "so": 9,
     "avg": 0.188,
     "ops": 0.465
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69332",
@@ -11564,7 +11955,8 @@
     "so": 6,
     "avg": 0.125,
     "ops": 0.425
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53103",
@@ -11593,7 +11985,8 @@
     "so": 3,
     "avg": 0.0,
     "ops": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52204",
@@ -11621,7 +12014,8 @@
     "qs": 0,
     "era": 5.44,
     "whip": 1.79
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56811",
@@ -11650,7 +12044,8 @@
     "so": 12,
     "avg": 0.161,
     "ops": 0.438
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53057",
@@ -11679,7 +12074,8 @@
     "so": 3,
     "avg": 0.083,
     "ops": 0.167
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51111",
@@ -11707,7 +12103,8 @@
     "qs": 1,
     "era": 5.53,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56322",
@@ -11717,7 +12114,6 @@
    "positions": [
     "1B",
     "LF",
-    "DH",
     "OF"
    ],
    "status": "ACTIVE",
@@ -11739,7 +12135,8 @@
     "so": 24,
     "avg": 0.217,
     "ops": 0.544
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "55392",
@@ -11769,7 +12166,8 @@
     "so": 22,
     "avg": 0.23,
     "ops": 0.552
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66233",
@@ -11777,7 +12175,7 @@
    "kboTeam": "OB",
    "playerType": "batter",
    "positions": [
-    "DH"
+    "Util"
    ],
    "status": "ACTIVE",
    "rank": 399,
@@ -11798,7 +12196,8 @@
     "so": 7,
     "avg": 0.133,
     "ops": 0.267
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50066",
@@ -11827,7 +12226,8 @@
     "so": 8,
     "avg": 0.154,
     "ops": 0.466
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64984",
@@ -11856,7 +12256,8 @@
     "so": 5,
     "avg": 0.111,
     "ops": 0.311
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56928",
@@ -11884,7 +12285,10 @@
     "qs": 0,
     "era": 4.68,
     "whip": 1.36
-   }
+   },
+   "replacementDate": "2026-03-28",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "66965",
@@ -11915,7 +12319,8 @@
     "so": 20,
     "avg": 0.173,
     "ops": 0.545
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55425",
@@ -11945,7 +12350,8 @@
     "so": 22,
     "avg": 0.183,
     "ops": 0.499
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55397",
@@ -11975,7 +12381,8 @@
     "so": 8,
     "avg": 0.143,
     "ops": 0.333
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65610",
@@ -12004,7 +12411,8 @@
     "so": 3,
     "avg": 0.0,
     "ops": 0.154
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56846",
@@ -12033,7 +12441,8 @@
     "so": 5,
     "avg": 0.0,
     "ops": 0.143
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56554",
@@ -12061,7 +12470,8 @@
     "qs": 0,
     "era": 1.64,
     "whip": 0.91
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55440",
@@ -12091,7 +12501,8 @@
     "so": 5,
     "avg": 0.062,
     "ops": 0.229
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54598",
@@ -12121,7 +12532,8 @@
     "so": 12,
     "avg": 0.119,
     "ops": 0.435
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67266",
@@ -12149,7 +12561,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 1.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "77263",
@@ -12177,7 +12590,8 @@
     "qs": 0,
     "era": 2.16,
     "whip": 1.32
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69416",
@@ -12206,7 +12620,8 @@
     "so": 7,
     "avg": 0.059,
     "ops": 0.217
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65769",
@@ -12234,7 +12649,8 @@
     "qs": 0,
     "era": 5.62,
     "whip": 2.02
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55215",
@@ -12262,7 +12678,8 @@
     "qs": 0,
     "era": 5.92,
     "whip": 1.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53305",
@@ -12291,7 +12708,8 @@
     "so": 9,
     "avg": 0.125,
     "ops": 0.285
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56939",
@@ -12319,7 +12737,10 @@
     "qs": 1,
     "era": 3.74,
     "whip": 1.75
-   }
+   },
+   "replacementDate": "2026-09-12",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "54303",
@@ -12349,7 +12770,8 @@
     "so": 8,
     "avg": 0.12,
     "ops": 0.24
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67828",
@@ -12377,7 +12799,8 @@
     "qs": 0,
     "era": 3.6,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "77446",
@@ -12405,7 +12828,8 @@
     "qs": 0,
     "era": 7.3,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61353",
@@ -12413,7 +12837,7 @@
    "kboTeam": "HT",
    "playerType": "batter",
    "positions": [
-    "DH"
+    "Util"
    ],
    "status": "ACTIVE",
    "rank": 421,
@@ -12434,7 +12858,8 @@
     "so": 10,
     "avg": 0.094,
     "ops": 0.304
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78756",
@@ -12464,7 +12889,8 @@
     "so": 13,
     "avg": 0.191,
     "ops": 0.467
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55926",
@@ -12494,7 +12920,8 @@
     "so": 35,
     "avg": 0.15,
     "ops": 0.442
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68902",
@@ -12522,7 +12949,8 @@
     "qs": 0,
     "era": 4.79,
     "whip": 1.26
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62864",
@@ -12551,7 +12979,8 @@
     "so": 5,
     "avg": 0.143,
     "ops": 0.286
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55503",
@@ -12579,7 +13008,8 @@
     "qs": 0,
     "era": 4.85,
     "whip": 1.54
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78288",
@@ -12608,7 +13038,8 @@
     "so": 21,
     "avg": 0.17,
     "ops": 0.462
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52731",
@@ -12637,7 +13068,8 @@
     "qs": 0,
     "era": 6.06,
     "whip": 1.53
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51301",
@@ -12666,7 +13098,8 @@
     "qs": 0,
     "era": 6.25,
     "whip": 1.76
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56855",
@@ -12694,7 +13127,11 @@
     "qs": 2,
     "era": 6.02,
     "whip": 1.69
-   }
+   },
+   "replacementOf": "55855",
+   "replacementDate": "2026-06-06",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "54903",
@@ -12722,7 +13159,8 @@
     "qs": 0,
     "era": 1.5,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63202",
@@ -12751,7 +13189,8 @@
     "so": 11,
     "avg": 0.1,
     "ops": 0.329
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69054",
@@ -12779,7 +13218,8 @@
     "qs": 0,
     "era": 7.23,
     "whip": 1.39
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55995",
@@ -12807,7 +13247,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54362",
@@ -12836,7 +13277,8 @@
     "qs": 2,
     "era": 4.29,
     "whip": 1.69
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "62244",
@@ -12865,7 +13307,8 @@
     "so": 12,
     "avg": 0.151,
     "ops": 0.38
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55420",
@@ -12894,7 +13337,8 @@
     "qs": 0,
     "era": 4.2,
     "whip": 1.47
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "78513",
@@ -12902,7 +13346,6 @@
    "kboTeam": "LT",
    "playerType": "batter",
    "positions": [
-    "DH",
     "LF",
     "OF"
    ],
@@ -12925,7 +13368,8 @@
     "so": 36,
     "avg": 0.221,
     "ops": 0.559
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52701",
@@ -12953,7 +13397,8 @@
     "qs": 1,
     "era": 5.18,
     "whip": 1.56
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52667",
@@ -12983,7 +13428,8 @@
     "so": 29,
     "avg": 0.158,
     "ops": 0.397
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68900",
@@ -13011,7 +13457,8 @@
     "qs": 0,
     "era": 3.92,
     "whip": 1.94
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55371",
@@ -13040,7 +13487,8 @@
     "so": 78,
     "avg": 0.226,
     "ops": 0.544
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55322",
@@ -13068,7 +13516,10 @@
     "qs": 0,
     "era": 4.8,
     "whip": 1.57
-   }
+   },
+   "replacementDate": "2026-04-21",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "56304",
@@ -13097,7 +13548,8 @@
     "so": 12,
     "avg": 0.128,
     "ops": 0.325
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56215",
@@ -13125,7 +13577,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.57
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69213",
@@ -13153,7 +13606,8 @@
     "qs": 0,
     "era": 5.73,
     "whip": 1.55
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66018",
@@ -13181,7 +13635,8 @@
     "qs": 0,
     "era": 6.12,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65522",
@@ -13209,7 +13664,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.77
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53540",
@@ -13237,7 +13693,8 @@
     "qs": 0,
     "era": 1.17,
     "whip": 1.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50705",
@@ -13265,7 +13722,8 @@
     "qs": 0,
     "era": 4.44,
     "whip": 1.59
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56967",
@@ -13293,7 +13751,8 @@
     "qs": 0,
     "era": 3.97,
     "whip": 1.41
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63492",
@@ -13321,7 +13780,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.15
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68092",
@@ -13349,7 +13809,8 @@
     "qs": 0,
     "era": 5.59,
     "whip": 1.38
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65707",
@@ -13377,7 +13838,8 @@
     "qs": 0,
     "era": 5.87,
     "whip": 1.48
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56415",
@@ -13405,7 +13867,8 @@
     "qs": 0,
     "era": 5.87,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "64596",
@@ -13433,7 +13896,8 @@
     "qs": 0,
     "era": 1.8,
     "whip": 1.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55764",
@@ -13461,7 +13925,8 @@
     "qs": 0,
     "era": 4.43,
     "whip": 1.77
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56334",
@@ -13489,7 +13954,8 @@
     "qs": 2,
     "era": 5.4,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "62951",
@@ -13517,7 +13983,8 @@
     "qs": 0,
     "era": 4.15,
     "whip": 1.65
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56474",
@@ -13546,7 +14013,11 @@
     "qs": 0,
     "era": 5.95,
     "whip": 1.68
-   }
+   },
+   "replacementOf": "56415",
+   "replacementDate": "2026-08-07",
+   "replacementType": "permanent",
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "51648",
@@ -13575,7 +14046,8 @@
     "qs": 0,
     "era": 6.68,
     "whip": 1.91
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50904",
@@ -13603,7 +14075,8 @@
     "qs": 0,
     "era": 3.0,
     "whip": 0.33
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67246",
@@ -13631,7 +14104,8 @@
     "qs": 0,
     "era": 3.38,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51761",
@@ -13660,7 +14134,8 @@
     "qs": 1,
     "era": 6.28,
     "whip": 1.69
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "64580",
@@ -13688,7 +14163,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 0.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56841",
@@ -13716,7 +14192,8 @@
     "qs": 1,
     "era": 6.1,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "61895",
@@ -13744,7 +14221,8 @@
     "qs": 0,
     "era": 4.76,
     "whip": 1.53
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52430",
@@ -13773,7 +14251,8 @@
     "so": 57,
     "avg": 0.167,
     "ops": 0.496
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66858",
@@ -13801,7 +14280,8 @@
     "qs": 0,
     "era": 3.86,
     "whip": 1.07
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55359",
@@ -13829,7 +14309,8 @@
     "qs": 0,
     "era": 6.23,
     "whip": 1.56
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50036",
@@ -13857,7 +14338,8 @@
     "qs": 0,
     "era": 5.91,
     "whip": 2.06
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51097",
@@ -13885,7 +14367,8 @@
     "qs": 0,
     "era": 4.05,
     "whip": 1.35
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56540",
@@ -13914,7 +14397,8 @@
     "qs": 0,
     "era": 6.43,
     "whip": 1.29
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67263",
@@ -13942,7 +14426,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54904",
@@ -13970,7 +14455,8 @@
     "qs": 0,
     "era": 7.45,
     "whip": 1.78
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54702",
@@ -13998,7 +14484,8 @@
     "qs": 0,
     "era": 4.76,
     "whip": 1.82
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69994",
@@ -14026,7 +14513,8 @@
     "qs": 0,
     "era": 2.7,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61643",
@@ -14054,7 +14542,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69516",
@@ -14082,7 +14571,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52530",
@@ -14111,7 +14601,8 @@
     "qs": 1,
     "era": 6.19,
     "whip": 1.7
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66920",
@@ -14140,7 +14631,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 2.04
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50126",
@@ -14168,7 +14660,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68242",
@@ -14196,7 +14689,8 @@
     "qs": 0,
     "era": 6.75,
     "whip": 1.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63543",
@@ -14224,7 +14718,8 @@
     "qs": 0,
     "era": 5.0,
     "whip": 1.56
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51230",
@@ -14252,7 +14747,8 @@
     "qs": 0,
     "era": 5.93,
     "whip": 1.54
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55221",
@@ -14280,7 +14776,8 @@
     "qs": 0,
     "era": 6.75,
     "whip": 1.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50992",
@@ -14309,7 +14806,8 @@
     "qs": 1,
     "era": 5.76,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56006",
@@ -14338,7 +14836,8 @@
     "so": 42,
     "avg": 0.185,
     "ops": 0.422
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56241",
@@ -14366,7 +14865,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54729",
@@ -14395,7 +14895,8 @@
     "qs": 0,
     "era": 5.51,
     "whip": 1.79
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51594",
@@ -14423,7 +14924,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50641",
@@ -14451,7 +14953,8 @@
     "qs": 0,
     "era": 4.5,
     "whip": 1.83
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50234",
@@ -14479,7 +14982,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 1.6
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "56797",
@@ -14507,7 +15011,8 @@
     "qs": 0,
     "era": 0.0,
     "whip": 3.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67048",
@@ -14535,7 +15040,8 @@
     "qs": 0,
     "era": 6.0,
     "whip": 1.83
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51264",
@@ -14564,7 +15070,8 @@
     "qs": 3,
     "era": 6.47,
     "whip": 1.61
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50596",
@@ -14592,7 +15099,8 @@
     "qs": 0,
     "era": 4.76,
     "whip": 2.82
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50157",
@@ -14621,7 +15129,8 @@
     "qs": 0,
     "era": 6.11,
     "whip": 1.7
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56318",
@@ -14650,7 +15159,8 @@
     "qs": 2,
     "era": 5.75,
     "whip": 1.79
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65639",
@@ -14678,7 +15188,8 @@
     "qs": 0,
     "era": 5.14,
     "whip": 1.71
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51586",
@@ -14706,7 +15217,8 @@
     "qs": 0,
     "era": 6.75,
     "whip": 1.88
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56366",
@@ -14734,7 +15246,8 @@
     "qs": 0,
     "era": 9.0,
     "whip": 2.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69620",
@@ -14762,7 +15275,8 @@
     "qs": 0,
     "era": 5.4,
     "whip": 2.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68928",
@@ -14790,7 +15304,8 @@
     "qs": 0,
     "era": 6.75,
     "whip": 1.75
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54503",
@@ -14818,7 +15333,8 @@
     "qs": 0,
     "era": 5.06,
     "whip": 1.75
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54808",
@@ -14846,7 +15362,8 @@
     "qs": 0,
     "era": 9.0,
     "whip": 2.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68529",
@@ -14874,7 +15391,8 @@
     "qs": 0,
     "era": 6.0,
     "whip": 1.83
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50710",
@@ -14902,7 +15420,8 @@
     "qs": 0,
     "era": 13.5,
     "whip": 3.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69962",
@@ -14931,7 +15450,8 @@
     "qs": 0,
     "era": 6.75,
     "whip": 1.68
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54910",
@@ -14960,7 +15480,8 @@
     "qs": 0,
     "era": 6.14,
     "whip": 1.84
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53301",
@@ -14988,7 +15509,8 @@
     "qs": 0,
     "era": 8.31,
     "whip": 1.85
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55382",
@@ -15016,7 +15538,8 @@
     "qs": 0,
     "era": 5.68,
     "whip": 2.05
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54537",
@@ -15044,7 +15567,8 @@
     "qs": 0,
     "era": 4.76,
     "whip": 2.29
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65056",
@@ -15072,7 +15596,8 @@
     "qs": 0,
     "era": 27.0,
     "whip": 6.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52867",
@@ -15100,7 +15625,8 @@
     "qs": 0,
     "era": 13.5,
     "whip": 1.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68403",
@@ -15128,7 +15654,8 @@
     "qs": 0,
     "era": 10.8,
     "whip": 3.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56218",
@@ -15156,7 +15683,8 @@
     "qs": 0,
     "era": 7.31,
     "whip": 2.06
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "54404",
@@ -15184,7 +15712,8 @@
     "qs": 0,
     "era": 11.57,
     "whip": 2.14
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56709",
@@ -15213,7 +15742,8 @@
     "qs": 1,
     "era": 7.56,
     "whip": 1.58
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55146",
@@ -15241,7 +15771,8 @@
     "qs": 0,
     "era": 6.68,
     "whip": 1.81
-   }
+   },
+   "playerOrigin": "foreign"
   },
   {
    "id": "51702",
@@ -15270,7 +15801,8 @@
     "qs": 0,
     "era": 8.31,
     "whip": 1.62
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68249",
@@ -15299,7 +15831,8 @@
     "qs": 0,
     "era": 6.37,
     "whip": 1.58
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "60263",
@@ -15328,7 +15861,8 @@
     "qs": 0,
     "era": 6.11,
     "whip": 1.7
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "76225",
@@ -15356,7 +15890,8 @@
     "qs": 0,
     "era": 7.94,
     "whip": 1.94
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "61268",
@@ -15384,7 +15919,8 @@
     "qs": 0,
     "era": 27.0,
     "whip": 3.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50812",
@@ -15412,7 +15948,8 @@
     "qs": 0,
     "era": 6.17,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51454",
@@ -15441,7 +15978,8 @@
     "qs": 0,
     "era": 6.25,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56165",
@@ -15469,7 +16007,8 @@
     "qs": 0,
     "era": 7.36,
     "whip": 2.45
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51163",
@@ -15497,7 +16036,8 @@
     "qs": 0,
     "era": 9.0,
     "whip": 3.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56469",
@@ -15525,7 +16065,8 @@
     "qs": 0,
     "era": 20.25,
     "whip": 2.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69113",
@@ -15553,7 +16094,8 @@
     "qs": 0,
     "era": 18.0,
     "whip": 4.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66451",
@@ -15581,7 +16123,8 @@
     "qs": 0,
     "era": 18.0,
     "whip": 4.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54906",
@@ -15610,7 +16153,8 @@
     "qs": 0,
     "era": 6.14,
     "whip": 1.64
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56567",
@@ -15638,7 +16182,8 @@
     "qs": 0,
     "era": 18.0,
     "whip": 5.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67116",
@@ -15667,7 +16212,8 @@
     "qs": 0,
     "era": 5.47,
     "whip": 1.86
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65949",
@@ -15695,7 +16241,8 @@
     "qs": 0,
     "era": 8.72,
     "whip": 1.97
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56633",
@@ -15723,7 +16270,8 @@
     "qs": 0,
     "era": 9.0,
     "whip": 2.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65343",
@@ -15751,7 +16299,8 @@
     "qs": 0,
     "era": 40.5,
     "whip": 4.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56548",
@@ -15779,7 +16328,8 @@
     "qs": 0,
     "era": 7.59,
     "whip": 2.16
-   }
+   },
+   "playerOrigin": "asian_quarter"
   },
   {
    "id": "55267",
@@ -15807,7 +16357,8 @@
     "qs": 0,
     "era": 7.59,
     "whip": 1.78
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50430",
@@ -15835,7 +16386,8 @@
     "qs": 0,
     "era": 40.5,
     "whip": 4.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63959",
@@ -15863,7 +16415,8 @@
     "qs": 0,
     "era": 7.62,
     "whip": 2.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68419",
@@ -15889,7 +16442,8 @@
     "pBb": 0,
     "pHbp": 0,
     "qs": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "50726",
@@ -15917,7 +16471,8 @@
     "qs": 0,
     "era": 16.88,
     "whip": 3.38
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69205",
@@ -15945,7 +16500,8 @@
     "qs": 0,
     "era": 12.27,
     "whip": 2.73
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67588",
@@ -15973,7 +16529,8 @@
     "qs": 0,
     "era": 9.64,
     "whip": 2.57
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67391",
@@ -16001,7 +16558,8 @@
     "qs": 0,
     "era": 9.3,
     "whip": 1.77
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56468",
@@ -16027,7 +16585,8 @@
     "pBb": 1,
     "pHbp": 0,
     "qs": 0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68036",
@@ -16055,7 +16614,8 @@
     "qs": 0,
     "era": 8.31,
     "whip": 1.77
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51058",
@@ -16084,7 +16644,8 @@
     "qs": 0,
     "era": 8.31,
     "whip": 2.31
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56066",
@@ -16112,7 +16673,8 @@
     "qs": 0,
     "era": 20.25,
     "whip": 2.62
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63765",
@@ -16140,7 +16702,8 @@
     "qs": 0,
     "era": 6.63,
     "whip": 1.88
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68639",
@@ -16168,7 +16731,8 @@
     "qs": 0,
     "era": 9.9,
     "whip": 1.9
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52395",
@@ -16196,7 +16760,8 @@
     "qs": 0,
     "era": 8.53,
     "whip": 1.63
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "51895",
@@ -16224,7 +16789,8 @@
     "qs": 0,
     "era": 8.31,
     "whip": 1.56
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53706",
@@ -16252,7 +16818,8 @@
     "qs": 0,
     "era": 8.22,
     "whip": 2.35
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56345",
@@ -16280,7 +16847,8 @@
     "qs": 0,
     "era": 6.11,
     "whip": 1.96
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "68159",
@@ -16308,7 +16876,8 @@
     "qs": 0,
     "era": 11.12,
     "whip": 2.47
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55010",
@@ -16336,7 +16905,8 @@
     "qs": 0,
     "era": 19.29,
     "whip": 3.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53754",
@@ -16364,7 +16934,8 @@
     "qs": 0,
     "era": 6.92,
     "whip": 2.23
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55996",
@@ -16392,7 +16963,8 @@
     "qs": 0,
     "era": 45.0,
     "whip": 5.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52868",
@@ -16421,7 +16993,8 @@
     "qs": 0,
     "era": 8.38,
     "whip": 2.79
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54319",
@@ -16450,7 +17023,8 @@
     "qs": 0,
     "era": 6.83,
     "whip": 1.95
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53973",
@@ -16479,7 +17053,8 @@
     "qs": 0,
     "era": 8.64,
     "whip": 2.4
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66145",
@@ -16507,7 +17082,8 @@
     "qs": 0,
     "era": 108.0,
     "whip": 18.0
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56312",
@@ -16535,7 +17111,8 @@
     "qs": 0,
     "era": 11.05,
     "whip": 2.18
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "67419",
@@ -16564,7 +17141,8 @@
     "qs": 0,
     "era": 8.27,
     "whip": 1.96
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52639",
@@ -16592,7 +17170,8 @@
     "qs": 0,
     "era": 7.36,
     "whip": 1.88
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55301",
@@ -16620,7 +17199,8 @@
     "qs": 0,
     "era": 10.12,
     "whip": 2.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52149",
@@ -16648,7 +17228,8 @@
     "qs": 0,
     "era": 10.8,
     "whip": 2.85
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "66047",
@@ -16676,7 +17257,8 @@
     "qs": 0,
     "era": 14.54,
     "whip": 3.23
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "53164",
@@ -16704,7 +17286,8 @@
     "qs": 0,
     "era": 21.0,
     "whip": 3.67
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52206",
@@ -16732,7 +17315,8 @@
     "qs": 0,
     "era": 9.45,
     "whip": 2.1
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56800",
@@ -16760,7 +17344,10 @@
     "qs": 0,
     "era": 9.56,
     "whip": 2.0
-   }
+   },
+   "replacementDate": "2026-05-05",
+   "replacementType": "injury_temp",
+   "playerOrigin": "foreign"
   },
   {
    "id": "50650",
@@ -16788,7 +17375,8 @@
     "qs": 0,
     "era": 8.4,
     "whip": 2.13
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "65109",
@@ -16816,7 +17404,8 @@
     "qs": 0,
     "era": 15.43,
     "whip": 2.43
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54705",
@@ -16844,7 +17433,8 @@
     "qs": 0,
     "era": 24.75,
     "whip": 3.25
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69168",
@@ -16873,7 +17463,8 @@
     "qs": 0,
     "era": 8.49,
     "whip": 2.49
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55507",
@@ -16902,7 +17493,8 @@
     "qs": 0,
     "era": 10.97,
     "whip": 2.44
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "69839",
@@ -16931,7 +17523,8 @@
     "qs": 0,
     "era": 9.49,
     "whip": 2.35
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "52844",
@@ -16959,7 +17552,8 @@
     "qs": 0,
     "era": 11.25,
     "whip": 2.88
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55313",
@@ -16988,7 +17582,8 @@
     "qs": 0,
     "era": 9.9,
     "whip": 1.9
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "54368",
@@ -17017,7 +17612,8 @@
     "qs": 0,
     "era": 15.88,
     "whip": 3.18
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56808",
@@ -17045,7 +17641,8 @@
     "qs": 0,
     "era": 22.5,
     "whip": 3.5
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55743",
@@ -17074,7 +17671,8 @@
     "qs": 0,
     "era": 8.02,
     "whip": 2.07
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "55377",
@@ -17103,7 +17701,8 @@
     "qs": 0,
     "era": 10.43,
     "whip": 2.05
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "63145",
@@ -17131,7 +17730,8 @@
     "qs": 0,
     "era": 10.54,
     "whip": 1.9
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56769",
@@ -17160,7 +17760,8 @@
     "qs": 0,
     "era": 8.74,
     "whip": 2.34
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56799",
@@ -17189,7 +17790,11 @@
     "qs": 0,
     "era": 10.23,
     "whip": 1.99
-   }
+   },
+   "replacementOf": "56712",
+   "replacementDate": "2026-07-20",
+   "replacementType": "permanent",
+   "playerOrigin": "foreign"
   },
   {
    "id": "69134",
@@ -17218,7 +17823,8 @@
     "qs": 0,
     "era": 7.31,
     "whip": 1.99
-   }
+   },
+   "playerOrigin": "domestic"
   },
   {
    "id": "56823",
@@ -17247,7 +17853,8 @@
     "qs": 2,
     "era": 7.41,
     "whip": 1.87
-   }
+   },
+   "playerOrigin": "asian_quarter"
   }
  ]
 }
